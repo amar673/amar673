@@ -1,32 +1,51 @@
 # Hi, I'm Amar 👋
 
-### Java Backend Developer | Full-Stack Application Development
+### Java Backend Developer | Spring Boot | Angular | PostgreSQL
 
-I build backend services and full-stack applications using Java, Spring Boot, REST APIs, SQL and Angular. I enjoy designing practical application workflows, working with relational databases, and taking projects from development through deployment.
+I build backend services and full-stack applications using Java, Spring Boot, REST APIs, SQL, and Angular. I enjoy designing practical application workflows, working with relational databases, and taking projects from development through deployment.
 
-## Featured project — CineBook
+## 🚀 Featured Project — CineBook
 
 A full-stack movie ticket booking platform with customer booking flows and an administration module.
 
-- 🌐 [Live application](https://cinebook-frontend-pied.vercel.app)
-- ⚙️ [Backend health API](https://cinebook-backend-oyzb.onrender.com/api/v1/health)
-- 💻 [Angular frontend source](https://github.com/amar673/cinebook-frontend)
-- ☕ [Spring Boot backend source](https://github.com/amar673/cinebook-backend)
+- 🌐 **Live application:** https://cinebook-frontend-pied.vercel.app
+- ⚙️ **Backend health API:** https://cinebook-backend-oyzb.onrender.com/api/v1/health
+- 💻 **Angular frontend:** https://github.com/amar673/cinebook-frontend
+- ☕ **Spring Boot backend:** https://github.com/amar673/cinebook-backend
 
-**Built with:** Java 21 · Spring Boot · Spring Security · JWT · PostgreSQL · Angular 21 · TypeScript
+### Key features
 
-## Technical skills
+- JWT-based authentication and role-based authorization
+- Movie, theatre, screen, and showtime management
+- Interactive seat selection and booking workflows
+- Digital tickets with QR verification and check-in
+- Admin dashboard for managing movies, theatres, shows, users, and bookings
+- Dark and light themes
 
-- **Backend:** Java, Spring Boot, Spring Security, REST APIs, JPA / Hibernate
-- **Frontend:** Angular, TypeScript, HTML, CSS
-- **Database:** PostgreSQL, SQL
-- **Tools:** Git, GitHub, Maven, Postman
-- **Deployment:** Render, Vercel
+### Technology stack
 
-## Connect
+Java 21 · Spring Boot · Spring Security · JWT · PostgreSQL · Angular 21 · TypeScript · REST APIs · Maven · Vercel · Render
 
-- GitHub: [@amar673](https://github.com/amar673)
+## 🧰 Technical skills
 
----
+| Area | Technologies |
+|---|---|
+| Backend | Java, Spring Boot, Spring Security, REST APIs, JPA / Hibernate |
+| Frontend | Angular, TypeScript, HTML, CSS |
+| Database | PostgreSQL, SQL |
+| Security | JWT authentication, role-based authorization |
+| Tools | Git, GitHub, Maven, npm, Postman |
+| Deployment | Render, Vercel |
 
-*Thanks for visiting my profile. Feel free to explore my repositories and live project.*
+## 🎯 Current focus
+
+- Strengthening Java and Spring Boot backend development
+- Improving API design, database modelling, and application security
+- Building maintainable full-stack applications
+- Improving code quality, documentation, and deployment workflows
+
+## 🤝 Connect
+
+- **GitHub:** https://github.com/amar673
+
+Feel free to explore my repositories and share feedback or collaboration ideas.
